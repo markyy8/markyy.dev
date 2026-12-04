@@ -89,7 +89,21 @@ rsvg-convert -w 1200 -h 630 assets/og-image.svg -o assets/og-image.png
 
 All skill text (EN/ES) lives in the `P` array at the top of `public/skills/skills.js`. Each path needs exactly 6 skills, two per tier (0, 1, 2), so the layout stays symmetric.
 
-## 5. Deploy to Cloudflare (Workers static assets)
+## 5. Fonts
+
+Archivo (variable width + weight) and Martian Mono are self-hosted in `public/fonts/` (SIL Open Font License, see `fonts/LICENSE-OFL.txt`). No Google Fonts requests.
+
+## 6. Catch-all 404 (unknown pages and subdomains)
+
+- `public/404.html` is the "page not found" screen with a button back to https://markyy.dev/.
+- Unknown paths on markyy.dev (`/whatever`) get it automatically: `not_found_handling: "404-page"` in `wrangler.jsonc`.
+- `src/worker.js` runs in front of the static files and checks the hostname:
+  - `www.markyy.dev/*` → 301 redirect to `https://markyy.dev/*`
+  - any other subdomain (`blog.markyy.dev`, `test.markyy.dev`, …) → the 404 page with a real 404 status
+- `wrangler.jsonc` declares the routes: custom domains `markyy.dev` and `www.markyy.dev`, plus the wildcard route `*.markyy.dev/*`.
+- **One-time DNS step for subdomains:** in Cloudflare → markyy.dev → DNS → Records, add `AAAA` · name `*` · IPv6 `100::` · **Proxied** (orange cloud). Without this record, unknown subdomains don't resolve at all, so the Worker never sees them. Cloudflare's free certificate covers one level (`blog.markyy.dev`), not two (`a.b.markyy.dev`).
+
+## 7. Deploy to Cloudflare (Workers static assets)
 
 The site lives in `public/`. `wrangler.jsonc` in the repo root tells Cloudflare to serve that folder.
 
