@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Marc Carrillos (markyy) — Patch notes v2.3">
+  <rect width="1200" height="630" fill="#F4F1EA"/>
+  <rect x="0" y="0" width="408" height="4" fill="#FF5B1F"/>
+  <rect x="408" y="0" width="792" height="4" fill="#D9D3C5"/>
+
+  <line x1="260" y1="64" x2="260" y2="566" stroke="#D9D3C5" stroke-width="1"/>
+  <line x1="72" y1="118" x2="1128" y2="118" stroke="#D9D3C5" stroke-width="1"/>
+  <line x1="72" y1="534" x2="1128" y2="534" stroke="#D9D3C5" stroke-width="1"/>
+
+  <text x="72" y="92" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="18" fill="#C23B08" letter-spacing="0.04em">v2.3 · DEC 2026</text>
+  <text x="296" y="92" font-family="'Instrument Serif', Georgia, serif" font-size="28" fill="#16150F">Marc Carrillos</text>
+  <text x="448" y="92" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="16" fill="#6B675C">markyy</text>
+  <circle cx="1018" cy="86" r="5" fill="#FF5B1F"/>
+  <text x="1034" y="92" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="15" fill="#6B675C">XP 34%</text>
+
+  <text x="72" y="196" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="14" fill="#6B675C" letter-spacing="0.06em">PATCH NOTES</text>
+  <text x="72" y="222" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="14" fill="#6B675C">SALAMANCA, ES</text>
+  <text x="72" y="470" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="14" fill="#C23B08">SUMMER 2027</text>
+  <text x="72" y="494" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="14" fill="#6B675C">INTERNSHIPS</text>
+
+  <text x="296" y="256" font-family="'Instrument Serif', Georgia, serif" font-size="88" fill="#16150F" letter-spacing="-1.8">I build with AI.</text>
+  <text x="296" y="346" font-family="'Instrument Serif', Georgia, serif" font-size="88" fill="#16150F" letter-spacing="-1.8">I'm learning to build</text>
+  <text x="296" y="436" font-family="'Instrument Serif', Georgia, serif" font-size="88" fill="#16150F" letter-spacing="-1.8">
+    <tspan font-style="italic">without</tspan><tspan> it too.</tspan>
+  </text>
+
+  <text x="296" y="494" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="16" fill="#6B675C">Computer Engineering @ USAL · 4 projects · 1 codebase → 5 platforms</text>
+
+  <text x="72" y="576" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="15" fill="#6B675C">devmarkyy@gmail.com</text>
+  <text x="296" y="576" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="15" fill="#6B675C">github.com/markyy8 · x.com/markyyfn</text>
+</svg>

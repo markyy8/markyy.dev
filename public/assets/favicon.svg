@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MC monogram">
+  <rect width="64" height="64" rx="12" fill="#F4F1EA"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="11.25" fill="none" stroke="#D9D3C5" stroke-width="1.5"/>
+  <text x="30" y="43" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="33" letter-spacing="-1.2" fill="#16150F">MC</text>
+  <circle cx="51.5" cy="40.5" r="4.2" fill="#FF5B1F"/>
+</svg>
