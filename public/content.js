@@ -40,7 +40,7 @@ export const content = {
       light: ["Switch to light mode", "Cambiar a modo claro"]
     },
     copied: ["email copied", "correo copiado"],
-    skillsMap: ["Map your own skills on the skill tree", "Dibuja tus propias habilidades en el árbol"],
+    skillsMap: ["Explore my skill tree: what I've shipped and what I'm working on next", "Explora mi árbol de habilidades: lo que he publicado y en qué trabajo ahora"],
     xp: ["XP", "XP"],
     screensSoon: ["screens soon", "capturas pronto"],
     showMore: ["Show more", "Ver más"],

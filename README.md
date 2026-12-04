@@ -85,9 +85,17 @@ rsvg-convert -w 1200 -h 630 assets/og-image.svg -o assets/og-image.png
 
 ## 4. Skill tree (`/skills/`)
 
-`public/skills/` is a standalone page: a radial map with a "You" node in the middle and 8 paths around it (3 tiers × 2 skills each, deeper = further out). Visitors follow paths, mark skills as learning/done, and pan/zoom/click around. Progress stays in their browser (`mk_skills`); language is shared with the main site (`mc_lang`).
+`public/skills/` shows **my** skill tree as a radial map: "Marc" in the middle, one branch per area, skills further out the more they build on earlier ones. Visitors can drag, zoom and click any node to see the proof or plan behind it.
 
-All skill text (EN/ES) lives in the `P` array at the top of `public/skills/skills.js`. Each path needs exactly 6 skills, two per tier (0, 1, 2), so the layout stays symmetric.
+Everything is edited in **`public/skills/tree.js`** (EN/ES):
+
+- `s: "done"`: shipped / can do it (filled node)
+- `s: "learning"`: in progress (half-filled)
+- `s: "next"`: a logical next step (dashed)
+- `now: true`: the one thing per branch I'm pushing on next (orange ring)
+- `c: [...]`: skills that build on this one
+
+Branches don't need to match: a branch with more end-points automatically gets a bigger slice of the circle. The branch with the most "done" skills is highlighted in orange.
 
 ## 5. Fonts
 
