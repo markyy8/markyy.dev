@@ -72,7 +72,7 @@ Drop WebP project screenshots into `assets/` using these exact filenames:
 - `assets/estudiapp-desktop.webp` (recommended 16:10, e.g., `1600×1000`)
 - `assets/politruths.webp` (recommended 16:9, e.g., `1600×900`)
 
-If any file is missing, the site reserves the exact frame aspect ratio (zero layout shift) and displays an empty thin-ink frame with `"screens soon"` / `"capturas pronto"`.
+If none of a project's images exist, its device/browser frame is hidden entirely; it appears as soon as at least one image is there. (Until then, each visit logs a harmless 404 per missing file.)
 
 If you later edit `assets/favicon.svg` or `assets/og-image.svg` and want to re-export the PNGs:
 
@@ -83,7 +83,13 @@ rsvg-convert -w 180 -h 180 assets/favicon.svg -o assets/apple-touch-icon.png
 rsvg-convert -w 1200 -h 630 assets/og-image.svg -o assets/og-image.png
 ```
 
-## 4. Deploy to Cloudflare (Workers static assets)
+## 4. Skill tree (`/skills/`)
+
+`public/skills/` is a standalone page: a radial map with a "You" node in the middle and 8 paths around it (3 tiers × 2 skills each, deeper = further out). Visitors follow paths, mark skills as learning/done, and pan/zoom/click around. Progress stays in their browser (`mk_skills`); language is shared with the main site (`mc_lang`).
+
+All skill text (EN/ES) lives in the `P` array at the top of `public/skills/skills.js`. Each path needs exactly 6 skills, two per tier (0, 1, 2), so the layout stays symmetric.
+
+## 5. Deploy to Cloudflare (Workers static assets)
 
 The site lives in `public/`. `wrangler.jsonc` in the repo root tells Cloudflare to serve that folder.
 

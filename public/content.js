@@ -32,6 +32,7 @@ export const content = {
       changelog: ["Changelog", "Changelog"],
       knownIssues: ["Known issues", "Fallos conocidos"],
       contact: ["Contact", "Contacto"],
+      skills: ["Skill tree", "Habilidades"],
       menu: ["Menu", "Menú"],
       close: ["Close", "Cerrar"],
       switchLang: ["Switch language to Spanish", "Cambiar idioma a inglés"],
@@ -39,6 +40,7 @@ export const content = {
       light: ["Switch to light mode", "Cambiar a modo claro"]
     },
     copied: ["email copied", "correo copiado"],
+    skillsMap: ["Map your own skills on the skill tree", "Dibuja tus propias habilidades en el árbol"],
     xp: ["XP", "XP"],
     screensSoon: ["screens soon", "capturas pronto"],
     showMore: ["Show more", "Ver más"],

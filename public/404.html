@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · markyy.dev</title>
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap">
+  <style>
+    :root { --bg: #F4F1EA; --ink: #16150F; --muted: #6B675C; --accent-text: #C23B08; }
+    [data-theme="dark"] { --bg: #15140F; --ink: #EDE8DC; --muted: #9A9485; --accent-text: #FF5B1F; }
+    html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); }
+    body { display: grid; place-items: center; min-height: 100vh; font: 17px/1.6 "Geist", system-ui, sans-serif; padding: 24px; box-sizing: border-box; }
+    main { max-width: 560px; }
+    .tag { font: 500 13px "Geist Mono", monospace; color: var(--accent-text); }
+    h1 { font: 400 clamp(36px, 7vw, 52px)/1.05 "Instrument Serif", Georgia, serif; margin: 8px 0 12px; }
+    p { color: var(--muted); margin: 0 0 20px; }
+    a { color: inherit; text-underline-offset: 0.24em; }
+    a:hover { color: var(--accent-text); }
+  </style>
+  <script>
+    try {
+      var t = localStorage.getItem("mc_theme");
+      if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) document.documentElement.setAttribute("data-theme", "dark");
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <main>
+    <div class="tag">FIXED · 404</div>
+    <h1>This page isn't in any release.</h1>
+    <p>Nothing lives at this address. Esta página no existe.</p>
+    <a href="/">← markyy.dev</a>
+  </main>
+</body>
+</html>
