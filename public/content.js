@@ -17,8 +17,8 @@ export const content = {
 
   ui: {
     docTitle: [
-      "Marc Carrillos (markyy): builder & Computer Engineering student",
-      "Marc Carrillos (markyy): builder y estudiante de Ingeniería Informática"
+      "Marc Carrillos (markyy): AI builder & Computer Engineering student",
+      "Marc Carrillos (markyy): AI builder y estudiante de Ingeniería Informática"
     ],
     docDesc: [
       "Personal website and living resume of Marc Carrillos (markyy), Computer Engineering student at Universidad de Salamanca shipping products with AI agents.",
@@ -61,7 +61,8 @@ export const content = {
     },
     issueStatus: {
       IN_PROGRESS: ["IN PROGRESS", "EN CURSO"],
-      PLANNED: ["PLANNED", "PLANEADO"]
+      PLANNED: ["PLANNED", "PLANEADO"],
+      WONTFIX: ["WON'T FIX", "NO SE ARREGLA"]
     },
     sections: {
       hero: ["PATCH NOTES", "NOTAS DE VERSIÓN"],
@@ -74,7 +75,7 @@ export const content = {
       contact: [["07 / CONTACT", "07 / CONTACTO"], ["Contact", "Contacto"]]
     },
     print: {
-      subtitle: ["Computer Engineering Student · Builder", "Estudiante de Ingeniería Informática · Builder"],
+      subtitle: ["AI Builder · Computer Engineering Student", "AI Builder · Estudiante de Ingeniería Informática"],
       eduHead: ["Education", "Formación"],
       edu: [
         "Ingeniería Informática (Computer Engineering, 4-year B.Sc.) — Universidad de Salamanca (USAL), 2nd year, graduating 2029",
@@ -87,8 +88,8 @@ export const content = {
       ],
       langHead: ["Languages", "Idiomas"],
       lang: [
-        "Spanish (native) · English (B2 certified with top marks, sitting C1; default working language)",
-        "Español (nativo) · Inglés (B2 certificado con la máxima nota, preparando C1; idioma habitual de trabajo)"
+        "Spanish (native) · English (fluent; my default working language)",
+        "Español (nativo) · Inglés (fluido; mi idioma habitual de trabajo)"
       ]
     }
   },
@@ -99,16 +100,16 @@ export const content = {
       "Abierto a prácticas verano 2027 · media jornada en remoto"
     ],
     heading: [
-      ["I build with AI. I'm learning to build ", "without", " it too."],
-      ["Construyo con IA. También estoy aprendiendo a construir ", "sin", " ella."]
+      ["I build ", "real products", " with a team of AI agents."],
+      ["Construyo ", "productos reales", " con un equipo de agentes de IA."]
     ],
     subheading: [
-      "Computer Engineering student at Universidad de Salamanca. I ship real products by directing AI agents from Anthropic, OpenAI and Google, and I'm learning the engineering underneath every one of them.",
-      "Estudiante de Ingeniería Informática en la Universidad de Salamanca. Saco productos reales dirigiendo agentes de IA de Anthropic, OpenAI y Google, y estoy aprendiendo la ingeniería que hay debajo de cada uno."
+      "AI builder and Computer Engineering student at Universidad de Salamanca. I own the product and direct agents from Anthropic, OpenAI and Google to build it: a study app on five platforms, a live civic-data site and Fortnite maps with hundreds of players at once.",
+      "AI builder y estudiante de Ingeniería Informática en la Universidad de Salamanca. El producto es mío y dirijo agentes de Anthropic, OpenAI y Google para construirlo: una app de estudio en cinco plataformas, una web de datos cívicos en vivo y mapas de Fortnite con cientos de jugadores a la vez."
     ],
     facts: [
-      ["3 projects shipped or in beta", "280 peak concurrent players on my Fortnite maps", "1 codebase → 5 platforms"],
-      ["3 proyectos publicados o en beta", "280 jugadores simultáneos de pico en mis mapas de Fortnite", "1 base de código → 5 plataformas"]
+      [["3", "products shipped or in beta"], ["280", "peak concurrent players on my maps"], ["5", "platforms from one codebase"]],
+      [["3", "productos publicados o en beta"], ["280", "jugadores simultáneos de pico en mis mapas"], ["5", "plataformas desde una sola base de código"]]
     ],
     ctaWork: ["See my work", "Ver proyectos"],
     ctaResume: ["Resume (PDF)", "Currículum (PDF)"],
@@ -205,6 +206,7 @@ export const content = {
       {
         title: ["Dicho vs. Hecho (PoliTruths)", "Dicho vs. Hecho (PoliTruths)"],
         type: ["Civic data", "Datos cívicos"],
+        rarity: "rare",
         year: ["2026", "2026"],
         status: "LIVE",
         statusNote: ["v1", "v1"],
@@ -232,10 +234,10 @@ export const content = {
           "Python (standard library only) · BOE, INE & Eurostat APIs · GitHub Actions · static site, hand-made SVG charts · running cost: 0 €",
           "Python (solo librería estándar) · APIs de BOE, INE y Eurostat · GitHub Actions · web estática, gráficos SVG propios · coste: 0 €"
         ],
-        honestNoteLabel: ["Honest note", "Nota honesta"],
+        honestNoteLabel: ["Next", "Lo siguiente"],
         honestNote: [
-          "A first version I built fast. Still improving how it detects promises and matches laws.",
-          "Una primera versión que saqué rápido. Sigo mejorando cómo detecta promesas y las cruza con leyes."
+          "v2: sharper promise detection and law matching.",
+          "v2: detección de promesas y cruce con leyes más precisos."
         ],
         media: {
           src: "./assets/politruths.webp",
@@ -246,6 +248,7 @@ export const content = {
       {
         title: ["Fortnite Maps (UEFN)", "Mapas de Fortnite (UEFN)"],
         type: ["Games", "Juegos"],
+        rarity: "epic",
         year: ["2023–now", "2023–hoy"],
         status: "LIVE",
         statusNote: null,
@@ -259,12 +262,12 @@ export const content = {
           [
             "Several published maps in Fortnite's creator platform (UEFN), each built from reading what works in the market.",
             "AI agents handle Verse code, UI/UX, and marketing assets like thumbnails and promo art. I handle the ideas, direction and quality.",
-            "Earned real (small) creator revenue."
+            "Earned creator revenue through Fortnite's creator program."
           ],
           [
             "Varios mapas publicados en la plataforma de creadores de Fortnite (UEFN), cada uno planteado leyendo qué funciona en el mercado.",
             "Los agentes de IA llevan el código en Verse, la UI/UX y los materiales de marketing como miniaturas y arte promocional. Yo llevo las ideas, la dirección y la calidad.",
-            "Generaron ingresos reales (pequeños) de creador."
+            "Generaron ingresos a través del programa de creadores de Fortnite."
           ]
         ]
       }
@@ -288,8 +291,8 @@ export const content = {
       label: ["Side quests", "Misiones secundarias"],
       items: [
         [
-          "Built AI-made websites with two friends and pitched them door-to-door to local businesses. Zero sales. Lesson: building is the easy part; selling is a skill.",
-          "Monté webs hechas con IA con dos amigos y fuimos puerta por puerta a ofrecerlas a negocios locales. Cero ventas. Lección: construir es la parte fácil; vender es una habilidad."
+          "Built AI-made websites with two friends and pitched them door-to-door to local businesses. Building is half the job; selling is the other half.",
+          "Monté webs hechas con IA con dos amigos y fuimos puerta por puerta a ofrecerlas a negocios locales. Construir es la mitad del trabajo; vender es la otra mitad."
         ]
       ]
     }
@@ -309,7 +312,7 @@ export const content = {
     principles: [
       ["01", ["Agents write the code. I own the product, and every detail gets reviewed.", "Los agentes escriben el código. El producto es mío y cada detalle pasa por revisión."]],
       ["02", ["Token budgets are real budgets. I design workflows to be efficient.", "El presupuesto de tokens es un presupuesto real. Diseño flujos para ser eficiente."]],
-      ["03", ["If I can't explain it, it isn't done. I'm closing that gap now.", "Si no sé explicarlo, no está terminado. Estoy cerrando esa brecha ahora."]]
+      ["03", ["If I can't explain it, it doesn't ship.", "Si no sé explicarlo, no se publica."]]
     ]
   },
 
@@ -322,7 +325,7 @@ export const content = {
         title: ["Lab season", "Temporada de laboratorio"],
         items: [
           ["NEW", ["Started a 3D speedcubing studio with React, TypeScript and Three.js.", "Empecé un estudio de speedcubing en 3D con React, TypeScript y Three.js."]],
-          ["LEARNED", ["First steps in TypeScript and 3D in the browser.", "Primeros pasos con TypeScript y 3D en el navegador."]]
+          ["LEARNED", ["TypeScript and real-time 3D in the browser.", "TypeScript y 3D en tiempo real en el navegador."]]
         ]
       },
       {
@@ -385,7 +388,7 @@ export const content = {
         title: ["Competitive era", "Etapa competitiva"],
         items: [
           ["NEW", ["Competitive Fortnite: top 80 in Spain, top 50–100 placements in EU events.", "Fortnite competitivo: top 80 en España y puestos top 50–100 en torneos europeos."]],
-          ["LEARNED", ["English, in English-speaking teams under tournament pressure.", "Inglés, jugando en equipos de habla inglesa bajo presión de torneo."]]
+          ["LEARNED", ["Fluent English, calling plays in international teams under tournament pressure.", "Inglés fluido, dando indicaciones en equipos internacionales bajo presión de torneo."]]
         ]
       },
       {
@@ -401,38 +404,31 @@ export const content = {
 
   knownIssues: {
     intro: [
-      "Every product has them. Here are mine, and what I'm doing about them.",
-      "Todo producto los tiene. Estos son los míos y qué estoy haciendo para arreglarlos."
+      "Every release ships with a few. These are mine.",
+      "Toda versión sale con alguno. Estos son los míos."
     ],
     triageNote: ["Last triaged Dec 2026.", "Última revisión: dic 2026."],
     items: [
       {
         id: "#001",
         status: "IN_PROGRESS",
-        progress: 15,
-        title: ["Writes most code with AI", "Escribo la mayor parte del código con IA"],
-        fix: ["Writing Python by hand every day: data structures and algorithms.", "Escribiendo Python a mano cada día: estructuras de datos y algoritmos."]
+        progress: 85,
+        title: ["Estudiapp is still invite-only", "Estudiapp sigue siendo solo por invitación"],
+        fix: ["Public launch at the end of December 2026.", "Lanzamiento público a finales de diciembre de 2026."]
       },
       {
         id: "#002",
         status: "IN_PROGRESS",
-        progress: 20,
-        title: ["Can't yet explain every line of my own apps", "Todavía no sé explicar cada línea de mis propias apps"],
-        fix: ["Reading and rebuilding parts of Estudiapp myself.", "Leyendo y rehaciendo partes de Estudiapp por mi cuenta."]
+        progress: 40,
+        title: ["The Lab has no public demos yet", "El laboratorio aún no tiene demos públicas"],
+        fix: ["Eye-tracking mouse and cubing studio demos ship next.", "Las demos del ratón ocular y del estudio de cubing son lo siguiente."]
       },
       {
         id: "#003",
-        status: "PLANNED",
-        progress: 0,
-        title: ["English certified at B2", "Inglés certificado en B2"],
-        fix: ["Sitting the C1 exam.", "Preparando el examen de C1."]
-      },
-      {
-        id: "#004",
-        status: "IN_PROGRESS",
-        progress: 10,
-        title: ["Small network", "Red de contactos pequeña"],
-        fix: ["Hackathons and building in public on X.", "Hackatones y construyendo en público en X."]
+        status: "WONTFIX",
+        progress: null,
+        title: ["Keeps starting new side projects", "No para de empezar proyectos nuevos"],
+        fix: ["Working as intended.", "Funciona según lo previsto."]
       }
     ]
   },
@@ -441,8 +437,8 @@ export const content = {
     {
       heading: ["Comfortable", "Cómodo"],
       items: [
-        ["Directing AI agents (Claude, OpenAI, Gemini)", "Prompting", "Product & UX design", "UEFN", "English (professional)"],
-        ["Dirigir agentes de IA (Claude, OpenAI, Gemini)", "Prompting", "Diseño de producto y UX", "UEFN", "Inglés (profesional)"]
+        ["Directing AI agents (Claude, OpenAI, Gemini)", "Prompting", "Product & UX design", "UEFN", "English (fluent)"],
+        ["Dirigir agentes de IA (Claude, OpenAI, Gemini)", "Prompting", "Diseño de producto y UX", "UEFN", "Inglés (fluido)"]
       ]
     },
     {
@@ -465,7 +461,7 @@ export const content = {
     [["Competitive gaming", "Gaming competitivo"], ["where I learned to perform under pressure.", "donde aprendí a rendir bajo presión."]],
     [["Gym", "Gimnasio"], ["the one streak I never break.", "la única racha que no rompo nunca."]],
     [["Markets", "Mercados"], ["I follow tech stocks closely. It's how I keep up with the industry.", "sigo de cerca las acciones tecnológicas. Es mi forma de estar al día en el sector."]],
-    [["Languages", "Idiomas"], ["Spanish (native), English (B2, going for C1).", "español (nativo), inglés (B2, yendo a por el C1)."]]
+    [["Languages", "Idiomas"], ["Spanish (native) and fluent English, my default working language.", "español (nativo) e inglés fluido, mi idioma habitual de trabajo."]]
   ],
 
   contact: {

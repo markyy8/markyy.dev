@@ -175,7 +175,9 @@ function renderHero() {
     after
   ]);
 
-  const facts = el("ul", { class: "fact-row mono" }, t(h.facts).map((f) => el("li", { text: f })));
+  const facts = el("ul", { class: "fact-row" }, t(h.facts).map(([num, label]) =>
+    el("li", {}, [el("b", { class: "fact-num", text: num }), el("span", { class: "fact-label", text: label })])
+  ));
 
   const ctas = el("div", { class: "cta-row" }, [
     el("a", { class: "btn btn-primary", href: "#work", text: t(h.ctaWork) }),
@@ -261,7 +263,7 @@ function renderWork() {
     })
   );
 
-  const featuredEl = el("article", { class: "project project-featured reveal" }, [
+  const featuredEl = el("article", { class: "project project-featured reveal", "data-rarity": "legendary" }, [
     el("div", { class: "project-meta mono" }, [
       el("span", { text: `${t(f.type)} · ${f.year}` }),
       el("span", { class: "chip chip-beta", text: f.status }),
@@ -317,7 +319,7 @@ function renderWork() {
       ]);
     }
 
-    return el("article", { class: "project reveal" }, [
+    return el("article", { class: "project reveal", "data-rarity": p.rarity || "rare" }, [
       el("div", { class: "project-meta mono" }, metaNodes),
       el("div", { class: "project-head" }, [el("h3", { class: "project-title", text: t(p.title) }), linksNode]),
       el("p", { class: "project-oneliner", text: t(p.oneLiner) }),
@@ -330,7 +332,7 @@ function renderWork() {
   });
 
   const lab = w.lab;
-  const labEl = el("article", { class: "project reveal" }, [
+  const labEl = el("article", { class: "project reveal", "data-rarity": "uncommon" }, [
     el("div", { class: "project-meta mono" }, [
       el("span", { text: `${t(lab.type)} · ${lab.year}` }),
       el("span", { class: "chip chip-wip", text: lab.status })
@@ -479,7 +481,8 @@ function renderKnownIssues() {
 
   const rows = ki.items.map((item) => {
     const pct = Math.max(0, Math.min(100, Number(item.progress) || 0));
-    const statusChipClass = item.status === "IN_PROGRESS" ? "chip chip-live" : "chip chip-wip";
+    const hasProgress = item.status !== "WONTFIX";
+    const statusChipClass = { IN_PROGRESS: "chip chip-live", WONTFIX: "chip chip-epic" }[item.status] || "chip chip-wip";
     return el("li", { class: "issue-row reveal" }, [
       el("span", { class: "issue-id mono", text: item.id }),
       el("div", {}, [
@@ -488,10 +491,10 @@ function renderKnownIssues() {
       ]),
       el("div", { class: "issue-status-col" }, [
         el("span", { class: statusChipClass, text: t(content.ui.issueStatus[item.status]) }),
-        el("div", { class: "issue-progress-wrap mono", "aria-label": `${pct}%` }, [
+        hasProgress ? el("div", { class: "issue-progress-wrap mono", "aria-label": `${pct}%` }, [
           el("div", { class: "issue-track", "aria-hidden": "true" }, [el("div", { class: "issue-fill", style: `width:${pct}%` })]),
           el("span", { class: "issue-pct", text: `${pct}%` })
-        ])
+        ]) : null
       ])
     ]);
   });
@@ -537,7 +540,7 @@ function renderBeyond() {
   const list = el(
     "ul",
     { class: "beyond-list reveal" },
-    content.beyond.map(([label, text]) => el("li", {}, [el("strong", { text: t(label) + ": " }), t(text)]))
+    content.beyond.map(([label, text]) => el("li", {}, [el("strong", { text: t(label) }), " ", t(text)]))
   );
 
   $("beyond").replaceChildren(

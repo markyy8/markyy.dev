@@ -3,36 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>404 · markyy.dev</title>
+  <title>Page not found · markyy.dev</title>
   <meta name="robots" content="noindex">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    :root { --bg: #F4F1EA; --ink: #16150F; --muted: #6B675C; --accent-text: #C23B08; }
-    [data-theme="dark"] { --bg: #15140F; --ink: #EDE8DC; --muted: #9A9485; --accent-text: #FF5B1F; }
-    html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); }
-    body { display: grid; place-items: center; min-height: 100vh; font: 17px/1.6 "Geist", system-ui, sans-serif; padding: 24px; box-sizing: border-box; }
-    main { max-width: 560px; }
-    .tag { font: 500 13px "Geist Mono", monospace; color: var(--accent-text); }
-    h1 { font: 400 clamp(36px, 7vw, 52px)/1.05 "Instrument Serif", Georgia, serif; margin: 8px 0 12px; }
-    p { color: var(--muted); margin: 0 0 20px; }
-    a { color: inherit; text-underline-offset: 0.24em; }
-    a:hover { color: var(--accent-text); }
+    @font-face { font-family: "Archivo"; src: url("/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+    @font-face { font-family: "Martian Mono"; src: url("/fonts/martian-mono.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh; display: grid; place-items: center; padding: 24px;
+      color: #ECEEF2; font: 17px/1.6 "Archivo", system-ui, sans-serif;
+      background:
+        radial-gradient(60% 70% at 85% 10%, rgba(76, 116, 255, 0.28), transparent 70%),
+        radial-gradient(45% 55% at 10% 100%, rgba(155, 77, 255, 0.16), transparent 70%),
+        linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 100% 44px,
+        linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 44px 100%,
+        #07080C;
+    }
+    main { width: min(620px, 100%); }
+    .code {
+      display: inline-flex; gap: 0.6rem; align-items: center; margin-bottom: 1.5rem;
+      font: 500 11px "Martian Mono", ui-monospace, monospace; color: #C49BFF;
+      border: 1px solid rgba(196, 155, 255, 0.45); background: rgba(155, 77, 255, 0.12); border-radius: 4px; padding: 0.35rem 0.7rem;
+    }
+    h1 {
+      margin: 0 0 1rem; font-weight: 800; font-stretch: 72%; font-variation-settings: "wdth" 72; text-transform: uppercase;
+      font-size: clamp(3rem, 11vw, 6rem); line-height: 0.86;
+    }
+    h1 span { color: #FFAE55; }
+    p { color: #C9CED8; margin: 0 0 2rem; max-width: 46ch; }
+    a.btn {
+      display: inline-flex; align-items: center; gap: 0.5rem; min-height: 48px; padding: 0 1.3rem; border-radius: 4px;
+      background: #2F6BFF; color: #fff; text-decoration: none;
+      font: 800 1rem/1 "Archivo", system-ui, sans-serif; font-stretch: 85%; font-variation-settings: "wdth" 85; text-transform: uppercase; letter-spacing: 0.03em;
+    }
+    a.btn:hover { background: #fff; color: #07080C; }
+    a.btn:focus-visible { outline: 2px solid #8EA6FF; outline-offset: 3px; }
   </style>
-  <script>
-    try {
-      var t = localStorage.getItem("mc_theme");
-      if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) document.documentElement.setAttribute("data-theme", "dark");
-    } catch (_) {}
-  </script>
 </head>
 <body>
   <main>
-    <div class="tag">FIXED · 404</div>
-    <h1>This page isn't in any release.</h1>
-    <p>Nothing lives at this address. Esta página no existe.</p>
-    <a href="/">← markyy.dev</a>
+    <div class="code">ERROR 404 · NOT IN ANY RELEASE</div>
+    <h1 id="t">This page <span>doesn't exist</span>.</h1>
+    <p id="d">Whatever was here never shipped, or the link has a typo. Everything that did ship is on the homepage.</p>
+    <a class="btn" id="b" href="https://markyy.dev/">← Back to markyy.dev</a>
   </main>
+  <script>
+    try {
+      var l = localStorage.getItem("mc_lang") || ((navigator.language || "").indexOf("es") === 0 ? "es" : "en");
+      if (l === "es") {
+        document.documentElement.lang = "es";
+        document.title = "Página no encontrada · markyy.dev";
+        document.getElementById("t").innerHTML = "Esta página <span>no existe</span>.";
+        document.getElementById("d").textContent = "Lo que hubiera aquí nunca se publicó, o el enlace tiene una errata. Todo lo publicado está en la portada.";
+        document.getElementById("b").textContent = "← Volver a markyy.dev";
+      }
+    } catch (_) {}
+  </script>
 </body>
 </html>

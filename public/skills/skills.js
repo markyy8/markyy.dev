@@ -206,7 +206,7 @@ function render() {
     }
     const tag = p.id === top ? tr("strongest") : p.id === low ? tr("improve") : "";
     nodes += `<g class="nd hub${on ? " on" : ""}${hot ? " top" : ""}${sel === p.id ? " sel" : ""}" data-id="${p.id}" transform="translate(${hub.x.toFixed(1)} ${hub.y.toFixed(1)})" tabindex="0" role="button" aria-label="${esc(p.n[L])}${on ? ` ${v}%` : ""}">
-      <circle class="c" r="24"/>${on && v ? `<circle r="${(5 + v / 100 * 15).toFixed(1)}" style="fill:${hot ? "var(--accent)" : "var(--ink)"}"/>` : ""}</g>`;
+      <circle class="c" r="24"/>${on && v ? `<circle r="${(5 + v / 100 * 15).toFixed(1)}" style="fill:${hot ? "var(--hot)" : "var(--ink)"}"/>` : ""}</g>`;
     nodes += `<g class="nd hub${on ? " on" : ""}${hot ? " top" : ""}" aria-hidden="true">${label(hub, 24, wrap(p.n[L], 12), "n", on ? `${v}%${tag ? " · " + tag : ""}` : "", 0)}</g>`;
   }
   nodes += `<g class="nd core${sel === "core" ? " sel" : ""}" data-id="core" tabindex="0" role="button" aria-label="${esc(tr("youTitle"))}"><circle class="c" r="46"/><text text-anchor="middle" y="9">${esc(tr("you"))}</text></g>`;
