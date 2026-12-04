@@ -1,5 +1,9 @@
 {
   "name": "markyy-dev",
   "compatibility_date": "2026-12-04",
-  "assets": { "directory": "./public" }
+  "assets": {
+    "directory": "./public",
+    // Unknown paths get public/404.html with a real 404 status.
+    "not_found_handling": "404-page"
+  }
 }

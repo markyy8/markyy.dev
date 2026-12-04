@@ -85,7 +85,8 @@ async function copyEmail() {
     if (navigator.clipboard && window.isSecureContext) {
       await navigator.clipboard.writeText(email);
     } else {
-      const ta = el("textarea", { value: email, "aria-hidden": "true" });
+      const ta = el("textarea", { "aria-hidden": "true" });
+      ta.value = email; // textarea has no value attribute; set the property
       ta.style.cssText = "position:fixed;opacity:0;pointer-events:none;";
       document.body.append(ta);
       ta.select();
@@ -523,7 +524,10 @@ function renderSkills() {
     el("div", { class: "margin-col", text: t(mLabel) }),
     el("div", { class: "content-col" }, [
       el("h2", { class: "section-heading", id: "skills-title", text: t(secTitle) }),
-      grid
+      grid,
+      el("p", { class: "skills-map-link no-print" }, [
+        el("a", { href: "/skills/", text: t(content.ui.skillsMap) + " →" })
+      ])
     ])
   );
 }
@@ -688,7 +692,7 @@ function wireEvents() {
     const tag = (e.target && e.target.tagName) || "";
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable)) return;
 
-    const k = e.key.toLowerCase();
+    const k = (e.key || "").toLowerCase();
     if (k === "t") { e.preventDefault(); toggleTheme(); }
     else if (k === "e") { e.preventDefault(); copyEmail(); }
     else if (k === "l") { e.preventDefault(); toggleLang(); }

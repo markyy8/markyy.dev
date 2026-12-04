@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill tree · markyy.dev</title>
+  <meta name="description" content="A radial skill map: pick your paths, mark what you know, see where you're strong and where to go next.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://markyy.dev/skills/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://markyy.dev/skills/">
+  <meta property="og:title" content="Skill tree · markyy.dev">
+  <meta property="og:description" content="Pick your paths, mark what you know, see where you're strong and where to go next.">
+  <meta property="og:image" content="https://markyy.dev/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="./skills.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("mc_theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+        var l = localStorage.getItem("mc_lang");
+        if (l === "es" || l === "en") document.documentElement.lang = l;
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="bar">
+    <a class="home" href="/"><span aria-hidden="true">←</span> <span class="serif">Marc Carrillos</span></a>
+    <h1 class="serif" id="title">Skill tree</h1>
+    <button type="button" class="lang mono" id="lang">EN / es</button>
+  </header>
+
+  <svg id="map" role="application" aria-roledescription="skill map" aria-label="Skill map">
+    <g id="world"></g>
+  </svg>
+
+  <aside class="card" id="card" hidden aria-live="polite"></aside>
+
+  <div class="zoom" role="group" id="zoom">
+    <button type="button" id="zin" aria-label="Zoom in">+</button>
+    <button type="button" id="zout" aria-label="Zoom out">−</button>
+    <button type="button" id="zfit" aria-label="Fit to screen">⤢</button>
+  </div>
+  <p class="hint mono" id="hint"></p>
+
+  <noscript><p class="hint">The skill map needs JavaScript.</p></noscript>
+  <script type="module" src="./skills.js"></script>
+</body>
+</html>
