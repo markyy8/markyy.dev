@@ -273,20 +273,6 @@ export const content = {
       }
     ],
 
-    lab: {
-      title: ["The Lab", "El laboratorio"],
-      type: ["Experiments", "Experimentos"],
-      year: "2026",
-      status: "WIP",
-      intro: ["Experiments I'm still building. Demos coming.", "Experimentos que sigo construyendo. Demos próximamente."],
-      items: [
-        [["3D cubing studio", "Estudio de cubing 3D"], ["a 3D speedcubing workspace in the browser. React, TypeScript, Vite and Three.js.", "un espacio de speedcubing 3D en el navegador. React, TypeScript, Vite y Three.js."]],
-        [["Eye-tracking mouse", "Ratón con seguimiento ocular"], ["move the cursor with your eyes.", "mover el cursor con los ojos."]],
-        [["Point to click", "Apuntar para hacer clic"], ["click on screen by pointing at it.", "hacer clic en pantalla señalándola."]],
-        [["No-keyboard typing", "Escribir sin teclado"], ["type on a bare table.", "escribir directamente sobre una mesa vacía."]]
-      ]
-    },
-
     sideQuests: {
       label: ["Side quests", "Misiones secundarias"],
       items: [
@@ -322,10 +308,10 @@ export const content = {
       {
         version: "v2.3",
         date: ["Dec 2026", "dic 2026"],
-        title: ["Lab season", "Temporada de laboratorio"],
+        title: ["markyy.dev", "markyy.dev"],
         items: [
-          ["NEW", ["Started a 3D speedcubing studio with React, TypeScript and Three.js.", "Empecé un estudio de speedcubing en 3D con React, TypeScript y Three.js."]],
-          ["LEARNED", ["TypeScript and real-time 3D in the browser.", "TypeScript y 3D en tiempo real en el navegador."]]
+          ["NEW", ["This site: patch notes, a living resume and an interactive skill tree.", "Esta web: notas de versión, un CV vivo y un árbol de habilidades interactivo."]],
+          ["LEARNED", ["TypeScript and React.", "TypeScript y React."]]
         ]
       },
       {
@@ -418,13 +404,6 @@ export const content = {
       },
       {
         id: "#002",
-        status: "IN_PROGRESS",
-        progress: 40,
-        title: ["The Lab has no public demos yet", "El laboratorio aún no tiene demos públicas"],
-        fix: ["Eye-tracking mouse and cubing studio demos ship next.", "Las demos del ratón ocular y del estudio de cubing son lo siguiente."]
-      },
-      {
-        id: "#003",
         status: "WONTFIX",
         progress: null,
         title: ["Keeps starting new side projects", "No para de empezar proyectos nuevos"],

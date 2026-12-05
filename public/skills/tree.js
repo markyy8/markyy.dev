@@ -82,7 +82,7 @@ export const TREE = [
           },
           {
             t: ["TypeScript & React", "TypeScript y React"], s: "learning",
-            d: ["Building the 3D cubing studio with them.", "Construyendo el estudio de cubing 3D con ellos."],
+            d: ["Typed, component-based frontends.", "Frontends tipados y basados en componentes."],
             c: [
               { t: ["Three.js", "Three.js"], s: "learning", d: ["Real-time 3D in the browser.", "3D en tiempo real en el navegador."] }
             ]
@@ -168,22 +168,6 @@ export const TREE = [
         ]
       },
       { t: ["Reading the market", "Leer el mercado"], s: "done", d: ["Each map planned from what's working on the platform.", "Cada mapa planteado a partir de lo que funciona en la plataforma."] }
-    ]
-  },
-
-  {
-    t: ["Lab", "Laboratorio"],
-    c: [
-      {
-        t: ["Computer vision input", "Visión por ordenador"], s: "learning",
-        d: ["Experiments in controlling a computer without mouse or keyboard.", "Experimentos para controlar el ordenador sin ratón ni teclado."],
-        c: [
-          { t: ["Eye-tracking mouse", "Ratón ocular"], s: "learning", d: ["Move the cursor with your eyes.", "Mover el cursor con los ojos."] },
-          { t: ["Point to click", "Apuntar y clic"], s: "learning", d: ["Click on screen by pointing at it.", "Hacer clic señalando la pantalla."] },
-          { t: ["No-keyboard typing", "Escribir sin teclado"], s: "learning", d: ["Type on a bare table.", "Escribir sobre una mesa vacía."] }
-        ]
-      },
-      { t: ["Public demos", "Demos públicas"], s: "next", now: true, d: ["Short videos of each experiment.", "Vídeos cortos de cada experimento."] }
     ]
   },
 

@@ -331,29 +331,12 @@ function renderWork() {
     ]);
   });
 
-  const lab = w.lab;
-  const labEl = el("article", { class: "project reveal", "data-rarity": "uncommon" }, [
-    el("div", { class: "project-meta mono" }, [
-      el("span", { text: `${t(lab.type)} · ${lab.year}` }),
-      el("span", { class: "chip chip-wip", text: lab.status })
-    ]),
-    el("div", { class: "project-head" }, [el("h3", { class: "project-title", text: t(lab.title) })]),
-    el("p", { class: "project-oneliner", text: t(lab.intro) }),
-    el(
-      "ul",
-      { class: "lab-list" },
-      lab.items.map(([name, desc]) =>
-        el("li", { class: "lab-item" }, [
-          el("span", {}, [el("strong", { text: t(name) + ": " }), t(desc)]),
-          el("span", { class: "chip chip-wip", text: "WIP" })
-        ])
-      )
-    ),
-    el("div", { class: "side-quests" }, [
-      el("span", { class: "side-quests-label mono", text: t(w.sideQuests.label) }),
-      ...w.sideQuests.items.map((item) => document.createTextNode(t(item)))
-    ])
-  ]);
+  const sideQuestsEl = w.sideQuests
+    ? el("div", { class: "side-quests reveal" }, [
+        el("span", { class: "side-quests-label mono", text: t(w.sideQuests.label) }),
+        ...w.sideQuests.items.map((item) => document.createTextNode(t(item)))
+      ])
+    : null;
 
   $("work").replaceChildren(
     el("div", { class: "margin-col", text: t(mLabel) }),
@@ -361,7 +344,7 @@ function renderWork() {
       el("h2", { class: "section-heading", id: "work-title", text: t(secTitle) }),
       featuredEl,
       ...projectEls,
-      labEl
+      sideQuestsEl
     ])
   );
 }
